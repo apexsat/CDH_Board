@@ -5658,6 +5658,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -6504,6 +6627,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "ApexSat CDH Board"
 		(exclude_from_sim no)
@@ -6526,6 +6764,18 @@
 		(uuid "7db6410a-7cc7-41d0-bd7d-50320e061f40")
 	)
 	(junction
+		(at 172.72 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "07686051-5540-4fae-8b49-29a430d0a87d")
+	)
+	(junction
+		(at 209.55 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0935fbdf-294a-4386-a8a5-306206408b74")
+	)
+	(junction
 		(at 137.16 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6536,6 +6786,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1b0b3418-5696-4a8d-9648-29347bb13d20")
+	)
+	(junction
+		(at 262.89 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c91535a-22cd-41de-860a-91a3c5f6f1f5")
 	)
 	(junction
 		(at 193.04 34.29)
@@ -6554,6 +6810,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "23923894-d59b-4913-b9d8-0d5db94ea9bb")
+	)
+	(junction
+		(at 228.6 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "36a87b6a-fd38-4206-8d35-2edeb311b1ec")
 	)
 	(junction
 		(at 279.4 130.81)
@@ -6578,6 +6840,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e1690ae-f3bc-4d28-a724-03b84a932c3c")
+	)
+	(junction
+		(at 173.99 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44b8d6b4-a20e-4cab-8737-d69ea3548877")
 	)
 	(junction
 		(at 68.58 102.87)
@@ -6676,6 +6944,12 @@
 		(uuid "88f64f7b-a107-462c-82d2-6bc6bb53c178")
 	)
 	(junction
+		(at 231.14 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "928f424c-5682-4384-9d62-261776eec522")
+	)
+	(junction
 		(at 196.85 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6706,6 +6980,12 @@
 		(uuid "b404dace-c658-47e5-aa5a-3702438760a4")
 	)
 	(junction
+		(at 262.89 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba9e7658-d40c-4527-85cb-e0e98d135715")
+	)
+	(junction
 		(at 212.09 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6722,6 +7002,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c809979a-deb5-4da7-9608-1e570cf31232")
+	)
+	(junction
+		(at 226.06 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ccaea50b-3830-42d4-882f-c17746dbcebd")
 	)
 	(junction
 		(at 212.09 148.59)
@@ -6802,6 +7088,10 @@
 	(no_connect
 		(at 152.4 109.22)
 		(uuid "08fd7af5-e06c-4acc-b582-835b87160c81")
+	)
+	(no_connect
+		(at 236.22 99.06)
+		(uuid "0cf7a5a7-6032-4c07-a3d5-4b72dea009e3")
 	)
 	(no_connect
 		(at 278.13 144.78)
@@ -6960,6 +7250,14 @@
 		(uuid "8c9d4cf6-06ad-4a7b-a550-5cca593fd2c7")
 	)
 	(no_connect
+		(at 248.92 99.06)
+		(uuid "8d4b43e5-8510-4c04-92ac-45751350bffb")
+	)
+	(no_connect
+		(at 236.22 104.14)
+		(uuid "92247944-d9e7-4751-b9dc-839ed371d0b1")
+	)
+	(no_connect
 		(at 248.92 111.76)
 		(uuid "928f968f-09df-44ce-af24-eef79ac90acf")
 	)
@@ -6974,6 +7272,10 @@
 	(no_connect
 		(at 152.4 121.92)
 		(uuid "9792687b-32cb-4fe3-8650-6eeb8b2ef42d")
+	)
+	(no_connect
+		(at 248.92 93.98)
+		(uuid "97bbf5e4-2f4a-4146-982e-1be4825d446b")
 	)
 	(no_connect
 		(at 152.4 104.14)
@@ -6994,6 +7296,10 @@
 	(no_connect
 		(at 278.13 121.92)
 		(uuid "9ec65e0e-1ac7-4b56-bb60-9af8a18420d3")
+	)
+	(no_connect
+		(at 248.92 104.14)
+		(uuid "a2b95a65-8bab-4a5d-9f8f-29d48e7fe4a4")
 	)
 	(no_connect
 		(at 278.13 96.52)
@@ -7022,10 +7328,6 @@
 	(no_connect
 		(at 278.13 147.32)
 		(uuid "b0461e9b-1ab7-40d8-a6e2-955a85069405")
-	)
-	(no_connect
-		(at 116.84 104.14)
-		(uuid "b08a0a90-b2c6-4116-9a32-43fd181137fe")
 	)
 	(no_connect
 		(at 265.43 139.7)
@@ -7058,10 +7360,6 @@
 	(no_connect
 		(at 152.4 58.42)
 		(uuid "c1568612-0661-4592-9fc0-e683922479d3")
-	)
-	(no_connect
-		(at 152.4 124.46)
-		(uuid "c161536b-3d98-4d37-a1ed-67689b7f83bc")
 	)
 	(no_connect
 		(at 278.13 119.38)
@@ -7437,7 +7735,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 41.91) (xy 212.09 41.91)
+			(xy 203.2 41.91) (xy 209.55 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7447,7 +7745,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 128.27) (xy 179.07 128.27)
+			(xy 170.18 128.27) (xy 173.99 128.27)
 		)
 		(stroke
 			(width 0)
@@ -7577,16 +7875,6 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 152.4) (xy 236.22 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38293a38-b2f9-4d09-a271-523c3b8ccc99")
-	)
-	(wire
-		(pts
 			(xy 114.3 99.06) (xy 116.84 99.06)
 		)
 		(stroke
@@ -7694,6 +7982,16 @@
 			(type default)
 		)
 		(uuid "4b797668-90a2-4fbd-a24b-cfa9b28f997d")
+	)
+	(wire
+		(pts
+			(xy 209.55 41.91) (xy 212.09 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b9c03c6-f01e-4d0f-9c71-28ee7465b7ab")
 	)
 	(wire
 		(pts
@@ -7957,6 +8255,16 @@
 	)
 	(wire
 		(pts
+			(xy 173.99 128.27) (xy 179.07 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6cbe6366-0852-4a5a-a480-2c9792552ade")
+	)
+	(wire
+		(pts
 			(xy 248.92 157.48) (xy 262.89 157.48)
 		)
 		(stroke
@@ -8104,6 +8412,16 @@
 			(type default)
 		)
 		(uuid "82df34aa-738c-42f2-8dc4-07e2969bc258")
+	)
+	(wire
+		(pts
+			(xy 114.3 104.14) (xy 116.84 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84dfc038-55e6-447f-b25f-49ff803f8079")
 	)
 	(wire
 		(pts
@@ -8357,6 +8675,16 @@
 	)
 	(wire
 		(pts
+			(xy 231.14 152.4) (xy 236.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f78482-2687-4088-83d5-bafdd44485b8")
+	)
+	(wire
+		(pts
 			(xy 76.2 85.09) (xy 83.82 85.09)
 		)
 		(stroke
@@ -8384,6 +8712,16 @@
 			(type default)
 		)
 		(uuid "a884f14e-e390-4968-a3a8-96fdf4ce62c8")
+	)
+	(wire
+		(pts
+			(xy 172.72 148.59) (xy 179.07 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9e245c4-f815-4be5-973d-1416e1c7ba63")
 	)
 	(wire
 		(pts
@@ -8417,7 +8755,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 148.59) (xy 179.07 148.59)
+			(xy 170.18 148.59) (xy 172.72 148.59)
 		)
 		(stroke
 			(width 0)
@@ -8817,6 +9155,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 124.46) (xy 154.94 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0629b61-54c5-4332-93ff-b78c64fb4f51")
+	)
+	(wire
+		(pts
 			(xy 278.13 129.54) (xy 279.4 129.54)
 		)
 		(stroke
@@ -9085,7 +9433,7 @@
 		)
 		(uuid "44bcf835-a334-4f59-a1f7-d235c1c57049")
 	)
-	(label "DEBUG_TX"
+	(label "USART3_TX"
 		(at 218.44 73.66 0)
 		(effects
 			(font
@@ -9235,7 +9583,7 @@
 		)
 		(uuid "87a9580a-d375-4519-b8f6-a1181ff5a167")
 	)
-	(label "DEBUG_RX"
+	(label "USART3_RX"
 		(at 218.44 76.2 0)
 		(effects
 			(font
@@ -9344,6 +9692,16 @@
 			(justify left bottom)
 		)
 		(uuid "b5bb46f4-3fc3-40f0-8b17-6f7cf0e4ca3a")
+	)
+	(label "USART3_RX"
+		(at 114.3 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b63a9f02-b187-4fd7-ac2b-a5cc31929bfa")
 	)
 	(label "I2C3_SDA"
 		(at 114.3 99.06 180)
@@ -9465,6 +9823,16 @@
 		)
 		(uuid "f3caa75e-f4dc-47d5-9efd-c31c6c0e4680")
 	)
+	(label "USART3_TX"
+		(at 154.94 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f429499e-ed84-472b-ad37-1637ac8352c0")
+	)
 	(label "NRST"
 		(at 100.33 21.59 180)
 		(effects
@@ -9519,7 +9887,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 105.7148 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -9568,6 +9936,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 66.04 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "03662b28-a3f5-4d1f-a7a1-7167366d5f07")
+		(property "Reference" "MH3"
+			(at 68.58 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 68.58 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 66.04 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 66.04 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4c29d575-bc6d-4583-b57f-5126fc8c5e2d")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "MH3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 101.6 123.19 0)
 		(mirror y)
@@ -9599,7 +10046,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 100.6348 127 0)
 			(hide yes)
 			(show_name no)
@@ -9642,6 +10089,85 @@
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
 					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 228.6 154.94 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0e90a68c-94e2-4533-9891-a72d3d9f020c")
+		(property "Reference" "#FLG06"
+			(at 228.6 156.845 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 228.6 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 228.6 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 228.6 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 228.6 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5355f69e-5c9b-49c2-9b94-56d163db0cbb")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -9882,6 +10408,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 173.99 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1ef9d5de-2000-45a3-a571-1f88e311abe4")
+		(property "Reference" "#FLG02"
+			(at 173.99 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 174.244 124.714 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 173.99 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1a00d880-b325-4362-8d36-0f74537c17c4")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 233.68 83.82 0)
 		(unit 1)
@@ -9993,7 +10597,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 169.8752 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -10075,7 +10679,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 91.1352 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10124,6 +10728,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 80.01 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f342613-4854-4cd6-9609-a6496449bc4a")
+		(property "Reference" "#PWR044"
+			(at 80.01 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 80.01 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 80.01 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6b851876-ae02-49d0-b3c8-3db83784bd23")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 78.74 106.68 0)
 		(unit 1)
@@ -10157,7 +10839,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 76.962 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -10283,6 +10965,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 139.7 34.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38bc43ce-c083-479c-995a-f18adefdaaf0")
+		(property "Reference" "#FLG01"
+			(at 139.7 32.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 139.7 29.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 139.7 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "012864e4-d410-462c-9cf0-718cb5a6125b")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 170.18 148.59 0)
 		(unit 1)
@@ -10355,6 +11115,85 @@
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
 					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 172.72 148.59 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ff13b81-4313-47b6-a432-0b550bacff8e")
+		(property "Reference" "#FLG03"
+			(at 172.72 150.495 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 172.72 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 172.72 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb701ea5-a2ea-4599-aa68-ee6b73c7e5c6")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -10739,7 +11578,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 176.53 55.118 90)
 			(hide yes)
 			(show_name no)
@@ -10897,7 +11736,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_9.78x4.72mm_W8.61mm_P2.54mm"
 			(at 185.42 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11057,7 +11896,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 66.802 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -11294,7 +12133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 194.0052 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11337,6 +12176,84 @@
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 179.07 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "64d790af-7e60-455e-b495-aabfbf2ae930")
+		(property "Reference" "#FLG04"
+			(at 179.07 118.745 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 180.34 117.348 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 179.07 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "18bbeeb9-15ac-4f9c-ab4b-ebf27c67fe06")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -11555,7 +12472,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6753df27-726a-424a-8647-c6521e788af0")
-		(property "Reference" "J2"
+		(property "Reference" "H1"
 			(at 242.57 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11575,7 +12492,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x26_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x26_P2.54mm_Vertical"
 			(at 241.3 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11767,7 +12684,85 @@
 		(instances
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
-					(reference "J2")
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 38.1 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6b7b5cdb-8af3-40f0-a5d7-713540b6f733")
+		(property "Reference" "#PWR041"
+			(at 38.1 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 38.1 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 38.1 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "340677a2-e761-4622-8064-a5a41f7bb3c0")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -11807,7 +12802,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.1652 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -11889,7 +12884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 103.632 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -11932,6 +12927,85 @@
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 231.14 152.4 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ee4852d-3114-4129-a65b-3d165b1e0018")
+		(property "Reference" "#FLG07"
+			(at 231.14 154.305 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 231.14 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 231.14 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b8b10ce-f089-4c66-9bb1-54356565c27b")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -12048,7 +13122,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 184.912 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -12297,6 +13371,167 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 80.01 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "761fd344-ed21-4582-8cca-d6f984405c07")
+		(property "Reference" "C16"
+			(at 83.82 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 83.82 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 80.9752 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 80.01 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "2679b381-80f3-4a4c-9fe3-3e683a4bb5c0")
+		)
+		(pin "1"
+			(uuid "2c0b14eb-9490-4dd1-9fcc-8ef5e5897dbb")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 80.01 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7951c943-d74a-4ce3-8d3a-d9e57dc5a83c")
+		(property "Reference" "MH4"
+			(at 82.55 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 82.55 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 80.01 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 80.01 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26733e74-1449-490f-a62d-955c37763d5a")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "MH4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 193.04 64.77 0)
 		(unit 1)
@@ -12386,7 +13621,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "81b3cbaf-97dc-43f4-8a37-c902967e6d44")
-		(property "Reference" "J3"
+		(property "Reference" "H2"
 			(at 271.78 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12406,7 +13641,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x26_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x26_P2.54mm_Vertical"
 			(at 270.51 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -12598,7 +13833,7 @@
 		(instances
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
-					(reference "J3")
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -12793,7 +14028,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 178.562 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -13107,7 +14342,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 197.612 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -13312,6 +14547,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 38.1 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a068cc5a-abcc-408a-b85a-b82fbebe089a")
+		(property "Reference" "C13"
+			(at 41.91 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 41.91 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 39.0652 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 38.1 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6933887a-63bb-4cbe-a84c-4ff0af110177")
+		)
+		(pin "1"
+			(uuid "4b402b21-4a97-488d-bd84-35cc6e4d8239")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 228.6 63.5 0)
 		(unit 1)
@@ -13390,6 +14707,163 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 52.07 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a31b76de-2580-499e-8c28-db546b9501e3")
+		(property "Reference" "#PWR042"
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 52.07 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 52.07 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 52.07 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "93b7e1a0-357f-4b06-8a90-f28e4a04dff0")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 262.89 157.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a7db5c20-5b24-4fd0-bd21-20358b8df3c5")
+		(property "Reference" "#FLG09"
+			(at 262.89 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 262.89 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 262.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "819f4e85-a60a-45f6-b5d7-2c89c10532ad")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 63.5 78.74 0)
 		(unit 1)
@@ -13423,7 +14897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 64.4652 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13472,6 +14946,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 38.1 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aa06d2f3-44fa-4254-a888-479e26798bcd")
+		(property "Reference" "MH1"
+			(at 40.64 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 40.64 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 38.1 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d9de87a-94ec-41a4-bdd5-1a40a2b2d423")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "MH1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 78.74 114.3 90)
 		(unit 1)
@@ -13505,7 +15058,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 78.74 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -14066,7 +15619,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 181.3052 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14226,7 +15779,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 147.0152 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14509,6 +16062,249 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 66.04 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c90ed924-6c98-4871-a60a-6e4354e789e0")
+		(property "Reference" "C15"
+			(at 69.85 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 69.85 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 67.0052 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 66.04 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "776de7ed-3014-48b0-8011-3ddfe875ebb4")
+		)
+		(pin "1"
+			(uuid "578ad4a0-0d48-41ae-bb22-82255e0da570")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 226.06 157.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ca8387dc-8c6a-4e2a-a4d7-b9c91fef2926")
+		(property "Reference" "#FLG05"
+			(at 226.06 159.385 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 226.06 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 226.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7784ce45-59a6-4dc9-85c5-26effb815591")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 52.07 168.91 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cb02c87a-f193-4500-aef9-a191782061f1")
+		(property "Reference" "C14"
+			(at 55.88 167.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 55.88 170.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.0352 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 52.07 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "885f2364-2680-4f71-9352-4c35d9de5c88")
+		)
+		(pin "1"
+			(uuid "680e99d8-9be3-4876-86b8-d28fcb66aa94")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 217.17 127 0)
 		(unit 1)
@@ -14742,6 +16538,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 66.04 172.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d72104c1-c03a-493b-88ee-8e97e60782d9")
+		(property "Reference" "#PWR043"
+			(at 66.04 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 66.04 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 66.04 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9aed9c3e-0221-4994-8269-f2ef83e13e23")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#PWR043")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 157.48 38.1 0)
 		(unit 1)
@@ -14775,7 +16649,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 158.4452 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14824,6 +16698,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 262.89 124.46 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dba5658f-f7c9-4f50-99bb-45b53fc199e4")
+		(property "Reference" "#FLG010"
+			(at 262.89 126.365 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 262.89 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 262.89 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7cd4791b-fe4a-4bf0-9544-b67680693086")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 212.09 38.1 0)
 		(unit 1)
@@ -14857,7 +16810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 213.0552 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -14900,6 +16853,85 @@
 			(project "CDH_version2"
 				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 209.55 41.91 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dfdbd713-2dc4-48c8-8bba-1b5deaeeee33")
+		(property "Reference" "#FLG08"
+			(at 209.55 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 209.55 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 209.55 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "46a2470f-2e14-42da-85e1-e1d83245f528")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -15017,7 +17049,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_9.78x4.72mm_W8.61mm_P2.54mm"
 			(at 105.41 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -15098,7 +17130,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 191.262 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -15178,7 +17210,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
 			(at 195.58 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15272,7 +17304,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 68.58 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -15332,6 +17364,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 52.07 162.56 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f161387a-86ce-4079-a40d-0814b1ebdb12")
+		(property "Reference" "MH2"
+			(at 54.61 160.0199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 54.61 162.5599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 52.07 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fa5d36b5-7588-4b29-8fe9-9d6851b6e52c")
+		)
+		(instances
+			(project "CDH_version2"
+				(path "/a09ded63-3065-4ac8-b0b1-a2949caddb8d"
+					(reference "MH2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 91.44 26.67 0)
 		(unit 1)
@@ -15365,7 +17476,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 92.4052 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -15602,7 +17713,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_SPST_PTS645Sx43SMTR92"
 			(at 80.01 26.67 0)
 			(hide yes)
 			(show_name no)
